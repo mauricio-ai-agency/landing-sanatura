@@ -100,6 +100,10 @@ const CierreYGarantia = () => {
                             </div>
                             <div className="bg-white text-blue-500 font-extrabold px-3 py-1 rounded text-xs shadow-sm">AMEX</div>
                             <div className="bg-slate-200 text-slate-800 font-extrabold px-3 py-1 rounded text-xs shadow-sm">PAYPAL</div>
+                            <div className="bg-white text-red-500 font-extrabold px-3 py-1 rounded text-xs shadow-sm border-b-2 border-yellow-400">OXXO</div>
+                            <div className="bg-sky-100 text-sky-800 font-extrabold px-3 py-1 rounded text-xs shadow-sm flex items-center gap-1">
+                                <span className="text-sky-500">🤝</span> MERCADO PAGO
+                            </div>
                         </div>
                     </div>
 
